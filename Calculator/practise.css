@@ -1,0 +1,18 @@
+.First{
+    display: flex;
+    justify-content: space-around;
+    border:red solid;
+    padding: 20px;
+    background-color: brown;
+    color: blueviolet;
+    list-style-type:none;
+}
+
+.second{
+
+    padding: 20px;
+    border:red solid 20px;
+
+
+
+}

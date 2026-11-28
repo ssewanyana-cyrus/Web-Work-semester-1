@@ -1,0 +1,32 @@
+.design{
+    background-color: aqua;
+    width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 20px auto;
+    text-align: left;
+    font-family: Arial;
+}
+.design h3{
+    text-align: center;
+}
+label{
+    display: inline-block;
+    width: 130px;
+    font-weight: bold;
+}
+input[type="text"], input[type="number"], input[type="email"], select{
+    width: 200px;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+input[type="submit"]{
+    width: 100%;
+    padding: 10px;
+    background-color: navy;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+}

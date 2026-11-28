@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My First Bootstrap Page</title>
+  
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&family=Geist:wght@100..900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+
+  <style>
+    
+    #gallery-carousel { --bs-carousel-items: 1; --bs-carousel-items-gap: 1rem; }
+    @media (min-width: 576px) { #gallery-carousel { --bs-carousel-items: 2; } }
+    @media (min-width: 992px) { #gallery-carousel { --bs-carousel-items: 3; } }
+
+    /* Keep all photos the same height */
+    #gallery-carousel img { height: 320px; object-fit: cover; }
+  </style>
+</head>
+<body>
+
+    
+
+ 
+  <header class="contains-inline">
+    <nav class="navbar md:navbar-expand bg-success fg-contrast-success" data-bs-theme="dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#home">My Website</a>
+
+        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+
+        <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+          <div class="drawer-header">
+            <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+          </div>
+          <div class="drawer-body">
+            <ul class="nav navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+              <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+          </div>
+        </dialog>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container py-4">
+
+    <section id="home" class="text-center mb-5">
+      <h1>Technology In Farming By Ssewanyana Cyrus </h1>
+      <p>Exploring the latest technological advancements in agriculture.</p>
+    </section>
+
+    
+    <section id="gallery">
+      <div id="gallery-carousel" class="carousel slide" data-bs-ends="stop">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h2 class="mb-0">Photo Gallery</h2>
+          <div>
+            <button class="btn-icon btn-sm" type="button" data-bs-target="#gallery-carousel" data-bs-slide="prev">
+              <span class="carousel-icon-prev" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="btn-icon btn-sm" type="button" data-bs-target="#gallery-carousel" data-bs-slide="next">
+              <span class="carousel-icon-next" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="istockphoto-543212762-1024x1024.jpg"d-block w-100 rounded-5" alt="Gallery photo 1">
+          </div>
+          <div class="carousel-item">
+            <img src="pexels-andromeda99-36192545 (1).jpg" class="d-block w-100 rounded-5" alt="Gallery photo 2">
+          </div>
+          <div class="carousel-item">
+            <img src="pexels-dolland-siwalette-3518049-5258368(1).jpg" class="d-block w-100 rounded-5" alt="Gallery photo 3">
+          </div>
+          <div class="carousel-item">
+            <img src="pexels-mazhar-arslanoglu-706220627-38389252.jpg" class="d-block w-100 rounded-5" alt="Gallery photo 4">
+          </div>
+          <div class="carousel-item">
+            <img src="pexels-dolland-siwalette-3518049-5258368(1).jpg" class="d-block w-100 rounded-5" alt="Gallery photo 5">
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="contact" class="text-center p-3 bg-success fg-contrast-success">
+    <h2>Contact</h2>
+    <p class="mb-0">ssewanyanacyrus5@gmail.com</p>
+  </footer>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>

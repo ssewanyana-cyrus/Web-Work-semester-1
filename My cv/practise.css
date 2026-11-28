@@ -1,0 +1,75 @@
+create this a basic css. <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="practise.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+  
+    <li>Form</li>
+    <li><button>apply now</button></li>
+    </ul>
+    <div class="second">
+        <center>
+            <h2 class="style">ABOUT ME</h2>
+        </center>
+        <p>My name is <b>Ssewanyana Cyrus</b>, a student at <b>Uganda Martyrs University</b> pursuing a bachelor's
+            degree in
+            Computer Science.</p>
+        <p>I am passionate about technology, with strong willingness to learn and adapt to new challenges.</p>
+        <p>My areas of interest include software development, web development, and data analysis. I have experience
+            in
+            programming.</p>
+        <p>Currently pursuing a bachelor's degree in Cs at <b>Uganda Martyrs University</b>.</p>
+        <p>I am also a former student of Kings College Budo where I completed my A-levels in 2023.</p>
+        <p>I have interest in learning new technologies and staying updated with the latest trends in the field of
+            computer
+            science.</p>
+
+        <h3>Education</h3>
+        <table border="1" cellpadding="8">
+            <tr>
+                <th>Institution</th>
+                <th>Qualification</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>Uganda Martyrs University</td>
+                <td>Bachelor's degree in Computer Science</td>
+                <td>Ongoing</td>
+            </tr>
+            <tr>
+                <td>Kings College Budo</td>
+                <td>A-levels</td>
+                <td>Completed in 2023</td>
+            </tr>
+        </table>
+
+        <h3>Areas of Interest</h3>
+        <table border="1" cellpadding="8">
+            <tr>
+                <th>No.</th>
+                <th>Area</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Software Development</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Web Development</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Data Analysis</td>
+            </tr>
+        </table>
+    </div>
+</body>
+
+</html>

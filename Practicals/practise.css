@@ -1,0 +1,43 @@
+body {
+    background-color: white;
+    color: black;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.second {
+    background-color: white;
+    padding: 20px;
+    border: 2px solid green;
+    border-radius: 10px;
+}
+
+h2.style {
+    color: green;
+}
+
+h3 {
+    color: darkgreen;
+}
+
+th {
+    background-color: green;
+    color: white;
+}
+
+td {
+    background-color: white;
+    color: black;
+}
+
+button {
+    background-color: darkgreen;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: green;
+}

@@ -1,0 +1,69 @@
+body{
+    background-color: lightgrey;
+    font-family: Arial;
+}
+
+.header{
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: navy;
+    text-decoration: underline;
+    padding-left: 10px;
+}
+
+.style {
+    color: navy;
+    font-size: 20px;
+}
+
+.Main-div {
+    display:flex;
+    gap: 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.first-div {
+    border: blue solid 3px;
+    flex: 1;
+    padding: 15px;
+    min-width: 250px;
+    background-color: lightblue;
+    color: black;
+    border-radius: 10px;
+}
+
+.Second-div {
+    border: green solid 3px;
+    flex: 1;
+    padding: 15px;
+    background-color: lightgreen;
+    color: black;
+    border-radius: 10px;
+}
+
+.Third-div {
+    border: purple solid 3px;
+    flex: 1;
+    padding: 15px;
+    min-width: 250px;
+    background-color: plum;
+    color: black;
+    border-radius: 10px;
+}
+
+.extra{
+    background-color: lightyellow;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    border: orange solid 3px;
+}
